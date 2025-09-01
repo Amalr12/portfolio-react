@@ -7,6 +7,8 @@ import { MdMail } from "react-icons/md";
 import { FaLinkedin } from "react-icons/fa6";
 import Footer from './Footer';
 import { Link } from 'react-router-dom';
+// import photo  from '...';
+// import sitpic  from 'mypicstand.jpeg';
 
 
 function Home() {
@@ -25,15 +27,15 @@ function Home() {
                 <div className="absolute inset-0 bg-black/50"></div>
                <nav className="fixed top-0 left-0 w-full bg-black text-white py-4 z-50">
                         <div className='flex  space-x-8'>
-                          <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl' /></span>
+                          <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl md:hidden' /></span>
               
               
                         </div>
                         <div className={clickStatus ? "block space-y-4 text-center text-white text-xl md:flex md:space-y-0 md:space-x-10 md:justify-center"
                           : "hidden md:flex md:space-x-10 md:justify-center text-white text-2xl"}>
                           <Link to={"/"} ><a href="#home" className="text-white block md:block">Home</a></Link>
-                          <Link to={"/"} > <a href="#about" className="text-white block md:block">About</a></Link>
-                          <Link to={"/"} ><a href="#skills" className="text-white block md:block">Skills</a></Link>
+                           <a href="#about" className="text-white block md:block">About</a>
+                          <a href="#skills" className="text-white block md:block">Skills</a>
                           <Link to={"/contact"}> <a href="#contact " className="text-white block md:block">Contact</a></Link>
                           <Link to={"/Projects"} ><a href="#project" className="text-white block md:block">Projects</a></Link>
                         </div>
@@ -44,7 +46,8 @@ function Home() {
                     {/* Profile Image */}
                     <div>
                         <img
-                            src="public/photo bg-grey.jpeg"
+                        
+                            src="/bggraypic.jpeg"
                             alt="Profile"
                             className="w-60 md:h-60 rounded-full border-4"
                         />
@@ -69,7 +72,7 @@ function Home() {
                 <div className="grid md:grid-cols-2 gap-10">
 
                     <div className='mt-10'>
-                        <img className='h-full w-full opacity-30' src="public/mypicsit.jpeg" alt="" />
+                        <img className='h-full w-full opacity-30' src="/mypicsit.jpeg" alt="" />
                     </div>
                     <div className='text-white mt-10 '>
                         <h1 className='font-bold text-4xl'>ABOUT</h1>

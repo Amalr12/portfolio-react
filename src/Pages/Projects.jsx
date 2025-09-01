@@ -3,6 +3,14 @@ import { FaGithub } from "react-icons/fa";
 import Footer from './Footer';
 import { TiThMenu } from "react-icons/ti";
 import { Link } from 'react-router-dom';
+// import emp  from 'empmgnt.png';
+// import todo  from 'todo.png';
+// import eduhub  from 'eduhub.png';
+// import souls  from 'souls.png';
+// import infant  from 'ecmrce.png';
+// import furniture  from 'furni.png';
+// import books  from 'bookstore.png';
+
 
 function Projects() {
   const [clickStatus, setClickStatus] = useState(false)
@@ -12,7 +20,7 @@ function Projects() {
         <div className="absolute inset-0"></div>
         <nav className="fixed top-0 left-0 w-full bg-black text-white py-4 z-50">
           <div className='flex  space-x-8'>
-            <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl' /></span>
+            <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl md:hidden' /></span>
 
 
           </div>
@@ -32,7 +40,7 @@ function Projects() {
           <h1 className='text-5xl  text-red-600 mb-6 text-center'>Projects</h1>
           <div className='grid md:grid-cols-[4fr_6fr] mt-20 m-5 p-10' >
             <div>
-              <img className='w-100 h-60' src="public/emp mgnt.png" alt="" />
+              <img className='w-100 h-60' src="/empmgnt.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>EMPLOYEE MANAGEMENT SYSTEM</h1>
@@ -48,7 +56,7 @@ function Projects() {
           </div>
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/todo.png" alt="" />
+              <img className='w-100 h-60' src="/todo.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>TODO App</h1>
@@ -62,7 +70,7 @@ function Projects() {
           </div>
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/eduhub.png" alt="" />
+              <img className='w-100 h-60' src="/eduhub.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>EDUHUB</h1>
@@ -76,7 +84,7 @@ function Projects() {
           </div>
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/souls.png" alt="" />
+              <img className='w-100 h-60' src="/souls.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>SOUL ROUTES</h1>
@@ -93,7 +101,7 @@ function Projects() {
 
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/e-cmrce.png" alt="" />
+              <img className='w-100 h-60' src="/ecmrce.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>INFANT WORLD</h1>
@@ -109,7 +117,7 @@ function Projects() {
 
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/furni.png" alt="" />
+              <img className='w-100 h-60' src="/furni.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>FURNICOM FURNITURE</h1>
@@ -124,7 +132,7 @@ function Projects() {
           </div>
           <div className='grid  md:grid-cols-[4fr_6fr] mt-20 m-5 p-10'>
             <div>
-              <img className='w-100 h-60' src="public/bookstore.png" alt="" />
+              <img className='w-100 h-60' src="/bookstore.png" alt="" />
             </div>
             <div className='text-white'>
               <h1 className='text-2xl text-red-600 font-bold'>ONLINE BOOKSTORE</h1>

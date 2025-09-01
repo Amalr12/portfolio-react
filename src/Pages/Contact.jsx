@@ -19,7 +19,7 @@ function Contact() {
         <div className="absolute inset-0"></div>
         <nav className="fixed top-0 left-0 w-full bg-black text-white py-4 z-50">
                  <div className='flex  space-x-8'>
-                   <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl' /></span>
+                   <span onClick={() => setClickStatus(!clickStatus)}><TiThMenu className='text-white text-3xl md:hidden' /></span>
        
        
                  </div>
@@ -33,7 +33,7 @@ function Contact() {
                  </div>
                </nav>
 
-        <section>
+        <section className='pt-24 px-6'>
           <h1 className='text-red-600 text-5xl text-center p-20 '>Contact</h1>
         <div className='grid md:grid-cols-3 '>
           <div></div>
